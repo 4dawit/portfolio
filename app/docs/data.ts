@@ -73,7 +73,7 @@ return (
     <div id="projects" ref={projectsContainerRef}>
     ...
 )`,
-        github: "https://github.com/dawitalemu4/portfolio",
+        github: "https://github.com/4dawit/portfolio",
         siteURL: "/",
         images: [
             "react.webp",
@@ -167,7 +167,7 @@ func ExecuteCurlRequest(c echo.Context) error {
         <textarea id="response-textarea" readonly>" + response.String() + "&#013;</textarea>
     ")
 }`,
-        github: "https://github.com/dawitalemu4/postwoman",
+        github: "https://github.com/4dawit/postwoman",
         siteURL: "https://postwoman.dev",
         images: [
             "go.webp",
@@ -238,7 +238,7 @@ public class AdminService {
     }
 }`,
         github: "https://github.com/ZERL-dev",
-        siteURL: "https://github.com/dawitalemu4/zerl-server",
+        siteURL: "https://github.com/4dawit/zerl-server",
         images: [
             "java.webp",
             "spring.webp",
@@ -494,7 +494,7 @@ const Background: React.FC<BackgroundProps> = ({ getBackgroundColor, getAccentCo
         </div>
     );
 };`,
-        github: "https://github.com/dawitalemu4/TapInWebPage",
+        github: "https://github.com/4dawit/TapInWebPage",
         siteURL: "https://letsalltapin.vercel.app",
         images: [
             "react.webp",
@@ -567,8 +567,8 @@ public class PlayerMovement : MonoBehaviour {
         return Physics2D.BoxCast( coll.bounds.center, coll.bounds.size, 0f, Vector2.down, .1f, jumpableGround );
     }
 }`,
-        github: "https://github.com/dawitalemu4/sonic",
-        siteURL: "https://github.com/dawitalemu4/sonic",
+        github: "https://github.com/4dawit/sonic",
+        siteURL: "https://github.com/4dawit/sonic",
         images: [
             "c.webp",
             "unity.webp"

@@ -19,10 +19,10 @@ export const ProjectsData: Project[] = [
             "htmx.webp",
             "js.webp"
         ],
-        github: "https://github.com/dawitalemu4/postwoman",
+        github: "https://github.com/4dawit/postwoman",
         siteURL: "https://postwoman.dev",
         thumbnail: "postwoman.webp",
-        video: "https://github.com/dawitalemu4/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f"
+        video: "https://github.com/4dawit/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f"
     },
     {
         element_id: "bl", header: "Baltimore Life Insurance",
@@ -54,14 +54,14 @@ export const ProjectsData: Project[] = [
             "next.webp",
             "ts.webp"
         ],
-        github: "https://github.com/dawitalemu4/TapInWebPage",
+        github: "https://github.com/4dawit/TapInWebPage",
         siteURL: "https://letsalltapin.vercel.app",
         thumbnail: "tapin.webp",
-        video: "https://github.com/dawitalemu4/TapInWebPage/assets/106638403/a7f8bbae-2aec-4d3d-a102-50c59a9ca071"
+        video: "https://github.com/4dawit/TapInWebPage/assets/106638403/a7f8bbae-2aec-4d3d-a102-50c59a9ca071"
     },
     {
         element_id: "dt", header: "Debre Tsion Church",
-        paragraph: "A website was created by 6 devs led by Dawit Alemu to give back to our childhood church. Has youtube live stream, calendar booking, and gallery features with an admin portal to manage website's contents. I also created a baptism certificate automation tool.",
+        paragraph: "A website was created by 6 devs led by Dawit to give back to our childhood church. Has youtube live stream, calendar booking, and gallery features with an admin portal to manage website's contents. I also created a baptism certificate automation tool.",
         icons: [
             "angular.webp",
             "firebase.webp",
@@ -95,8 +95,8 @@ export const ProjectsData: Project[] = [
             "unity.webp",
             "c.webp"
         ],
-        github: "https://github.com/dawitalemu4/sonic",
-        siteURL: "https://github.com/dawitalemu4/sonic",
+        github: "https://github.com/4dawit/sonic",
+        siteURL: "https://github.com/4dawit/sonic",
         thumbnail: "sonic.webp",
         video: "https://user-images.githubusercontent.com/106638403/235050515-7ffa43e3-2413-4777-80d0-e1a193054b8d.mp4"
     }

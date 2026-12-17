@@ -5,8 +5,8 @@ import Projects from "./sections/projects";
 import MiniGames from "./sections/mini-games";
 
 export const metadata: Metadata = {
-    title: "Dawit Alemu's Docs",
-    description: "Portfolio By Dawit Alemu"
+    title: "Dawit's Docs",
+    description: "Portfolio By Dawit"
 };
 
 export default function Docs() {

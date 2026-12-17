@@ -7,11 +7,13 @@ import Projects from "./sections/projects";
 import Contact from "./sections/contact";
 
 export const metadata: Metadata = {
-    title: "Dawit Alemu's Portfolio",
-    description: "Portfolio By Dawit Alemu"
+    title: "Dawit's Portfolio",
+    description: "Portfolio By Dawit"
 };
 
 export default function Home() {
+    const t: T = {a: "", struct: { x: 0, y: ""} }
+    console.log(t, JSON.stringify(t));
     return (
         <>
             <Sidebar/>

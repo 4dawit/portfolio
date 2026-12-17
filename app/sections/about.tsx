@@ -43,7 +43,7 @@ export default function About() {
                 <div id="about-container">
                     <div id="about-paragraph">
                         <p>
-                            Hello! My name is Dawit Alemu and I'm currently a senior at Towson University who loves to self-teach software engineering.
+                            Hello! My name is Dawit and I'm currently a senior at Towson University who loves to self-teach software engineering.
                             <br/><br/>
                             I'm mainly interested in full-stack web development, but open to learning new things.
                             <br/><br/>
@@ -51,7 +51,7 @@ export default function About() {
                         </p>
                     </div>                   
                     <div id="about-image">
-                        <img src="da.webp" alt="Faceshot of Dawit Alemu" />
+                        <img src="da.webp" alt="Faceshot of Dawit" />
                     </div>                 
                     <div id="about-title">
                         <h1>About</h1>
