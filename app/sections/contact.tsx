@@ -20,13 +20,13 @@ export default function Contact() {
             </div>
             <div id="contact-container">
                 <div id="contact-icons">
-                    <a href="https://mail.google.com/mail?view=cm&fs=1&to=dndawita@gmail.com&su=Draft" target="_blank" aria-label="Email Dawit Alemu">
+                    <a href="https://mail.google.com/mail?view=cm&fs=1&to=dndawita@gmail.com&su=Draft" target="_blank" aria-label="Email Dawit">
                         <img src="/icons/mail.webp" alt="Email Icon" />
                     </a>
-                    <a href="https://github.com/dawitalemu4" target="_blank" aria-label="View Dawit Alemu's GitHub">
+                    <a href="https://github.com/4dawit" target="_blank" aria-label="View Dawit's GitHub">
                         <img src="/icons/github.webp" alt="GitHub Icon" />
                     </a>
-                    <a href="https://www.linkedin.com/in/dawit-alemu4" target="_blank" aria-label="Visit Dawit Alemu's Linkedin">
+                    <a href="https://www.linkedin.com/in/4dawit" target="_blank" aria-label="Visit Dawit's Linkedin">
                         <img src="/icons/in.webp" alt="Linkedin Icon" />
                     </a>
                 </div>

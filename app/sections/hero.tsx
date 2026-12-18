@@ -69,7 +69,7 @@ export default function Hero() {
                         <div id="arrow">Scroll Down<HiArrowNarrowDown/></div>
                     </div>                
                     <div id="header-container">
-                        <p>Dawit Alemu</p>
+                        <p>Dawit</p>
                         <p>Full-Stack Software Engineer</p>
                     </div>
                 </div>

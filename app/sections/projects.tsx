@@ -92,7 +92,7 @@ export default function Projects() {
             </div>
             <div id="docs-link">
                 <p>
-                    And More... Browse My <a id="MoreGitHub" href="https://github.com/dawitalemu4" target="_blank" aria-label="View Dawit Alemu's GitHub">GitHub</a> or 
+                    And More... Browse My <a id="MoreGitHub" href="https://github.com/4dawit" target="_blank" aria-label="View Dawit's GitHub">GitHub</a> or 
                     Visit the <Link href="/docs">Docs Page for Devs</Link>!
                 </p>
             </div>
